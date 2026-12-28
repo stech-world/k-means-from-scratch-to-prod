@@ -1,0 +1,19 @@
+{
+  "as_of": "2011-07-01",
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary"
+  ],
+  "k": 4,
+  "customers": 5016,
+  "silhouette": 0.3738405852994147,
+  "stability_ari": 0.9487448402084385,
+  "segment_sizes": {
+    "0": 1441,
+    "1": 2105,
+    "2": 727,
+    "3": 743
+  },
+  "sklearn": "1.10.0"
+}
